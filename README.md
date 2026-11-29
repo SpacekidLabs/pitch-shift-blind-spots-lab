@@ -1,5 +1,7 @@
 # Pitch Shift Blind Spots Lab
 
+> **Archived (2026-11).** This early research continues in [representation-fragility-lab](https://github.com/SpacekidLabs/representation-fragility-lab). Kept read-only for reference.
+
 Mapping the regions of signal space where pitch-shifting algorithms fail.
 
 ## Research Questions
